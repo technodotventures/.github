@@ -15,4 +15,4 @@
 
 **[Expresso](https://github.com/technodotventures/expresso)** checks actions against rules you define. In our [refund example](https://github.com/technodotventures/expresso/blob/main/examples/refund.expresso), the amount can’t exceed what the customer paid.
 
-[Project guide](https://github.com/technodotventures/.github#open-source-at-techno-ventures) · [Techno Labs](https://techno.ventures/#labs) · [Portfolio](https://techno.ventures/#ventures) · [Team](https://techno.ventures/#team) · [Contact](mailto:tech@techno.ventures)
+[Project guide](https://github.com/technodotventures/.github#readme-ov-file) · [Techno Labs](https://techno.ventures/#labs) · [Portfolio](https://techno.ventures/#ventures) · [Team](https://techno.ventures/#team) · [Contact](mailto:tech@techno.ventures)

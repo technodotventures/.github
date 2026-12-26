@@ -1,10 +1,10 @@
 # Open source at Techno Ventures
 
 <p align="center">
-  <a href="https://github.com/technodotventures/smartware"><img src="social/smartware.png" width="49%" alt="Smartware, memory for AI agents"></a>
-  <a href="https://github.com/technodotventures/loopy"><img src="social/loopy.png" width="49%" alt="Loopy, autonomous research loops"></a>
-  <a href="https://github.com/technodotventures/expresso"><img src="social/expresso.png" width="49%" alt="Expresso, rules for agent actions"></a>
-  <a href="https://github.com/technodotventures/coffee-skills"><img src="social/coffee-skills.png" width="49%" alt="Coffee, agent skills and MCP setup"></a>
+  <a href="https://github.com/technodotventures/smartware"><img src="https://repository-images.githubusercontent.com/1413082143/933f4df6-1ef2-4ef0-9fe9-ee277d41756c" width="49%" alt="Smartware, memory for AI agents"></a>
+  <a href="https://github.com/technodotventures/loopy"><img src="https://repository-images.githubusercontent.com/1414222731/e54511e1-7cac-403b-a66f-b23f9c26ccf5" width="49%" alt="Loopy, autonomous research loops"></a>
+  <a href="https://github.com/technodotventures/expresso"><img src="https://repository-images.githubusercontent.com/1366200103/e8010e75-642a-4b8e-84b5-f7073d1f994c" width="49%" alt="Expresso, rules for agent actions"></a>
+  <a href="https://github.com/technodotventures/coffee-skills"><img src="https://repository-images.githubusercontent.com/1505886809/f472f86f-b309-4210-9600-56caaa2879a9" width="49%" alt="Coffee, agent skills and MCP setup"></a>
 </p>
 
 ## Try an example
