@@ -7,10 +7,12 @@
 
 ### Inside the studio
 
-**[Coffee](https://meetcoffee.ai/)** is a workspace for teams and their clients. [Connect your agent](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#connect) to turn meeting decisions into tasks on a project board.
+**[Coffee](https://meetcoffee.ai/)** brings meetings and projects together. [Connect your agent](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#connect) to turn decisions into tasks.
 
-**[Smartware](https://smartware.software/)** gives agents memory that respects source permissions. Our [**Loopy** experiment](https://github.com/technodotventures/smartware/blob/main/loopy.yml) measures how much relevant evidence Smartware can fit into 1,000 tokens.
+**[Smartware](https://smartware.software/)** gives agents memory that respects source permissions. [Run it locally](https://github.com/technodotventures/smartware#start-here-the-adoption-ladder).
 
-**[Expresso](https://github.com/technodotventures/expresso)** lets developers set rules for agent actions. In our [refund example](https://github.com/technodotventures/expresso/blob/main/examples/refund.expresso), an agent proposes an amount and the code checks it against what the customer paid.
+**[Loopy](https://loopy.systems/)** tests code changes proposed by agents. We use it to [measure Smartware’s recall](https://github.com/technodotventures/smartware/blob/main/.loopy/evaluators/recall.py) with a 1,000-token budget.
 
-[Techno Labs](https://techno.ventures/#labs) · [Portfolio](https://techno.ventures/#ventures) · [Team](https://techno.ventures/#team) · [Contact](mailto:tech@techno.ventures)
+**[Expresso](https://github.com/technodotventures/expresso)** checks actions against rules you define. In our [refund example](https://github.com/technodotventures/expresso/blob/main/examples/refund.expresso), the amount can’t exceed what the customer paid.
+
+[Project guide](https://github.com/technodotventures/.github#open-source-at-techno-ventures) · [Techno Labs](https://techno.ventures/#labs) · [Portfolio](https://techno.ventures/#ventures) · [Team](https://techno.ventures/#team) · [Contact](mailto:tech@techno.ventures)
