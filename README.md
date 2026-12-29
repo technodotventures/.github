@@ -1,19 +1,21 @@
 # Open source at Techno Ventures
 
-<p align="center">
-  <a href="https://github.com/technodotventures/smartware"><img src="https://repository-images.githubusercontent.com/1413082143/933f4df6-1ef2-4ef0-9fe9-ee277d41756c" width="49%" alt="Smartware, memory for AI agents"></a>
-  <a href="https://github.com/technodotventures/loopy"><img src="https://repository-images.githubusercontent.com/1414222731/e54511e1-7cac-403b-a66f-b23f9c26ccf5" width="49%" alt="Loopy, autonomous research loops"></a>
-  <a href="https://github.com/technodotventures/expresso"><img src="https://repository-images.githubusercontent.com/1366200103/e8010e75-642a-4b8e-84b5-f7073d1f994c" width="49%" alt="Expresso, rules for agent actions"></a>
-  <a href="https://github.com/technodotventures/coffee-skills"><img src="https://repository-images.githubusercontent.com/1505886809/f472f86f-b309-4210-9600-56caaa2879a9" width="49%" alt="Coffee, agent skills and MCP setup"></a>
-</p>
+The tools we build for AI agents, and how to try each one.
 
-## Try an example
+| Project | What it does | Start here |
+| --- | --- | --- |
+| **[Smartware](https://github.com/technodotventures/smartware)** | Memory for AI agents that tracks sources, permissions and changes over time | [Run a local memory server](https://github.com/technodotventures/smartware#start-here-the-adoption-ladder) |
+| **[Smartware connectors](https://github.com/technodotventures/smartware-connectors)** | OAuth, access grants and audit logs for MCP servers | [Grant temporary access to GitHub search](https://github.com/technodotventures/smartware-connectors#grant-access) |
+| **[Loopy](https://github.com/technodotventures/loopy)** | Research loops that keep a change only when it passes your tests and benchmarks | [Define a loop](https://github.com/technodotventures/loopy/blob/main/examples/minimal.yml) |
+| **[Expresso](https://github.com/technodotventures/expresso)** | A language for the rules an agent's action must pass before it runs | [Run the recovery demo](https://github.com/technodotventures/expresso#try-it) |
+| **[Coffee skills](https://github.com/technodotventures/coffee-skills)** | Connects Claude Code, Codex and other MCP clients to Coffee | [Connect your client](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#connect) |
 
-- **Smartware** — [Run a local memory server](https://github.com/technodotventures/smartware#start-here-the-adoption-ladder) or [grant temporary access to GitHub search](https://github.com/technodotventures/smartware-connectors#grant-access).
-- **Loopy** — [Define a loop](https://github.com/technodotventures/loopy/blob/main/examples/minimal.yml) that keeps a change only if the tests pass and the code runs faster.
-- **Expresso** — [Run the recovery demo](https://github.com/technodotventures/expresso#try-it) to see how Expresso handles a lost reply without issuing a second refund.
-- **Coffee** — [Connect your client](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#connect), [summarize a meeting](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#summarize-a-past-meeting) and [add a task to a project board](https://github.com/technodotventures/coffee-skills/blob/main/agents.md#add-or-move-a-board-task).
+They work together. We use Loopy to [measure Smartware's recall](https://github.com/technodotventures/smartware/blob/main/.loopy/evaluators/recall.py) within a 1,000-token budget.
 
-For Smartware 0.x, see the [original TypeScript implementation](https://github.com/technodotventures/smartware-legacy).
+Still on Smartware 0.x? Its [original TypeScript implementation](https://github.com/technodotventures/smartware-legacy) has its own repository.
 
-[Techno Ventures](https://techno.ventures/#about) · [GitHub organization](https://github.com/technodotventures) · [Contact](mailto:tech@techno.ventures)
+## About this repository
+
+It holds our [organization profile](profile/README.md) and the [contributing](CONTRIBUTING.md) and [security](SECURITY.md) guides for projects that don't have their own.
+
+[Techno Ventures](https://techno.ventures/) · [All repositories](https://github.com/orgs/technodotventures/repositories) · [Contact](https://techno.meetcoffee.ai/forms/HwE4bWORqBSXcR)
