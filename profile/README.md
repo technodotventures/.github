@@ -1,8 +1,8 @@
 <p>
   <a href="https://techno.ventures/">
     <picture>
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/technodotventures/.github/main/profile/techno-ventures-mobile.png">
-      <img src="https://raw.githubusercontent.com/technodotventures/.github/main/profile/techno-ventures.png" width="100%" alt="Techno Ventures">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/technodotventures/.github/main/profile/techno-ventures-dark.png">
+      <img src="https://raw.githubusercontent.com/technodotventures/.github/main/profile/techno-ventures-light.png" width="100%" alt="Techno Ventures">
     </picture>
   </a>
 </p>
